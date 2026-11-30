@@ -19,7 +19,7 @@ uid: 1
 template: false
 archive: false
 id: contact_form
-title: Contact
+title: 'Contact us'
 description: '<p>A basic site-wide contact form for your website. Submissions are stored as well as emailed to the site administrator.</p>'
 categories: {  }
 elements: |-
@@ -35,6 +35,9 @@ elements: |-
     '#type': textarea
     '#title': Message
     '#required': true
+  actions:
+    '#type': webform_actions
+    '#title': 'Submit button(s)'
 css: ''
 javascript: ''
 settings:
@@ -43,7 +46,7 @@ settings:
   ajax_progress_type: ''
   ajax_effect: ''
   ajax_speed: null
-  page: true
+  page: false
   page_submit_path: ''
   page_confirm_path: ''
   page_theme_name: ''

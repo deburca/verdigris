@@ -9,4 +9,5 @@ form_ids:
   - 'webform_submission_contact_form_*'
   - 'webform_submission_interest_*'
   - user_login_form
+  - webform_submission_contact_form_add_form
 show_form_ids: false
