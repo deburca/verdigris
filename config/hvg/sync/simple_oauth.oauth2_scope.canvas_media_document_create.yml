@@ -1,0 +1,18 @@
+uuid: 72DEC914-258B-4C95-8CAB-09CEAFB38162
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_media_document_create
+name: 'canvas:media:document:create'
+description: 'Canvas OAuth scope to create document media'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:media:document:create'
+  refresh_token:
+    status: true
+    description: 'canvas:media:document:create'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }

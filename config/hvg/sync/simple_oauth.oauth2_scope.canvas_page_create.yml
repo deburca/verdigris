@@ -1,0 +1,18 @@
+uuid: 2ECF0B08-F953-477F-8923-11CCE770D702
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_page_create
+name: 'canvas:page:create'
+description: 'Canvas OAuth scope to create pages'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:page:create'
+  refresh_token:
+    status: true
+    description: 'canvas:page:create'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }

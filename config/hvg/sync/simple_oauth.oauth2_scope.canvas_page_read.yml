@@ -1,0 +1,18 @@
+uuid: 5671A392-3AC9-4B6F-AEDD-7EA42AC42A41
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_page_read
+name: 'canvas:page:read'
+description: 'Canvas OAuth scope to read pages'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:page:read'
+  refresh_token:
+    status: true
+    description: 'canvas:page:read'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }

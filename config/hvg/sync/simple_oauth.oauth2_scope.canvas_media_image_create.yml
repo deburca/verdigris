@@ -1,0 +1,18 @@
+uuid: D85021D4-0EEA-41AB-B714-EBD7985FC66C
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_media_image_create
+name: 'canvas:media:image:create'
+description: 'Canvas OAuth scope to create image media'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:media:image:create'
+  refresh_token:
+    status: true
+    description: 'canvas:media:image:create'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }

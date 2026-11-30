@@ -1,0 +1,18 @@
+uuid: 3EE7D788-8038-4D98-B059-AB0DD968CFA5
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_asset_library
+name: 'canvas:asset_library'
+description: 'Canvas OAuth scope for asset library'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:asset_library'
+  refresh_token:
+    status: true
+    description: 'canvas:asset_library'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }

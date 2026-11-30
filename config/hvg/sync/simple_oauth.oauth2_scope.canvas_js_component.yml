@@ -1,0 +1,18 @@
+uuid: 09996FD3-2313-482F-9704-9C7DFB38B047
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_js_component
+name: 'canvas:js_component'
+description: 'Canvas OAuth scope for JS components'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:js_component'
+  refresh_token:
+    status: true
+    description: 'canvas:js_component'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }

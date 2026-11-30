@@ -1,0 +1,18 @@
+uuid: 614AB243-FB75-465C-8179-CA8A0DC497F4
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_media_view
+name: 'canvas:media:view'
+description: 'Canvas OAuth scope to view media'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:media:view'
+  refresh_token:
+    status: true
+    description: 'canvas:media:view'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }

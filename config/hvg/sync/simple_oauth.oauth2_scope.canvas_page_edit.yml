@@ -1,0 +1,18 @@
+uuid: C090601F-D269-430D-A41E-DF33B3DD1198
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_page_edit
+name: 'canvas:page:edit'
+description: 'Canvas OAuth scope to edit pages'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:page:edit'
+  refresh_token:
+    status: true
+    description: 'canvas:page:edit'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }

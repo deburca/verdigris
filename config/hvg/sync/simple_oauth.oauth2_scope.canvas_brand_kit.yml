@@ -1,0 +1,18 @@
+uuid: 2BBB0EC5-0F71-4298-B172-054A72D5F642
+langcode: en
+status: true
+dependencies: {  }
+id: canvas_brand_kit
+name: 'canvas:brand_kit'
+description: 'Canvas OAuth scope for brand kit'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'canvas:brand_kit'
+  refresh_token:
+    status: true
+    description: 'canvas:brand_kit'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration: {  }
