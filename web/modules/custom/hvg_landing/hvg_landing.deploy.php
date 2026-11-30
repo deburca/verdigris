@@ -23,7 +23,17 @@ use Drupal\hvg_landing\LandingPage;
  * Create the Canvas landing page at /home.
  */
 function hvg_landing_deploy_create_home_page(): string {
-  return LandingPage::create();
+  $msg = LandingPage::create();
+
+  // Set the /home Canvas page as the site's default front page.
+  $homepage = \Drupal::config('system.site')->get('homepage');
+  if ($homepage !== '/home') {
+    \Drupal::configFactory()->getEditable('system.site')
+      ->set('homepage', '/home')
+      ->save();
+  }
+
+  return $msg;
 }
 
 /**

@@ -43,6 +43,7 @@ permissions:
   - 'access navigation'
   - 'access trash'
   - 'administer menu'
+  - 'administer page template'
   - 'administer redirects'
   - 'administer url aliases'
   - 'create canvas_page'

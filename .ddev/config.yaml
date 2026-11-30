@@ -21,6 +21,7 @@ webimage_extra_packages: ['php${DDEV_PHP_VERSION}-yaml', 'php${DDEV_PHP_VERSION}
 dbimage_extra_packages: [sudo]
 use_dns_when_possible: false
 composer_version: "2"
+nodejs_version: "24"
 web_environment:
     - STORYBOOK_SERVER_RENDER_URL='https://${DDEV_PROJECT}.${DDEV_TLD}/storybook/stories/render'
     - PHP_OPCACHE_DISABLE=1
