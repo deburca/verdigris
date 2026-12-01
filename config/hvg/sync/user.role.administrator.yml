@@ -6,4 +6,7 @@ id: administrator
 label: Administrator
 weight: 3
 is_admin: true
-permissions: {  }
+permissions:
+  - 'access content'
+  - 'administer page template'
+  - 'edit canvas_page'
