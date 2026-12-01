@@ -1,18 +1,27 @@
-uuid: 5671A392-3AC9-4B6F-AEDD-7EA42AC42A41
+uuid: 0bc9d916-55f2-4f2b-b13a-70237d585970
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  enforced:
+    module:
+      - canvas_oauth
+_core:
+  default_config_hash: wJz7TUZonErDLDFhkeVHqTc9Wz-GRrMKAT8k04p7RNw
 id: canvas_page_read
 name: 'canvas:page:read'
-description: 'Canvas OAuth scope to read pages'
+description: 'Drupal Canvas: Read Pages'
 grant_types:
   authorization_code:
     status: true
-    description: 'canvas:page:read'
+    description: 'Authorization code access for reading Canvas Pages'
   refresh_token:
     status: true
-    description: 'canvas:page:read'
+    description: 'Refresh token access for reading Canvas Pages'
+  client_credentials:
+    status: true
+    description: 'Client credentials access for reading Canvas Pages'
 umbrella: false
 parent: null
 granularity_id: permission
-granularity_configuration: {  }
+granularity_configuration:
+  permission: 'access content'

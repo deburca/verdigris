@@ -1,18 +1,27 @@
-uuid: 2ECF0B08-F953-477F-8923-11CCE770D702
+uuid: b06d98ef-4d1e-4056-a62e-52ac58d334f7
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  enforced:
+    module:
+      - canvas_oauth
+_core:
+  default_config_hash: FSU_z0KQt6VYvgvkpzzAGeb9tCQ7fUfzmBeyUdIcewg
 id: canvas_page_create
 name: 'canvas:page:create'
-description: 'Canvas OAuth scope to create pages'
+description: 'Drupal Canvas: Create Pages'
 grant_types:
   authorization_code:
     status: true
-    description: 'canvas:page:create'
+    description: 'Authorization code access for creating Canvas Pages'
   refresh_token:
     status: true
-    description: 'canvas:page:create'
+    description: 'Refresh token access for creating Canvas Pages'
+  client_credentials:
+    status: true
+    description: 'Client credentials access for creating Canvas Pages'
 umbrella: false
 parent: null
 granularity_id: permission
-granularity_configuration: {  }
+granularity_configuration:
+  permission: 'create canvas_page'

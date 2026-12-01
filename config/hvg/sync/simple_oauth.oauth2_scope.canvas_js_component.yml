@@ -1,18 +1,27 @@
-uuid: 09996FD3-2313-482F-9704-9C7DFB38B047
+uuid: 2f60279e-f258-4821-ac70-a3626fd01ab1
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  enforced:
+    module:
+      - canvas_oauth
+_core:
+  default_config_hash: hC7lNmW-ShuTMr6aXkVh-a1YYomaqwmbBKdmvfxo83k
 id: canvas_js_component
 name: 'canvas:js_component'
-description: 'Canvas OAuth scope for JS components'
+description: 'Drupal Canvas: Full access to JavaScript components'
 grant_types:
+  client_credentials:
+    status: true
+    description: 'Client credentials access for JavaScript components'
   authorization_code:
     status: true
-    description: 'canvas:js_component'
+    description: 'Authorization code access for JavaScript components'
   refresh_token:
     status: true
-    description: 'canvas:js_component'
+    description: 'Refresh token access for JavaScript components'
 umbrella: false
 parent: null
 granularity_id: permission
-granularity_configuration: {  }
+granularity_configuration:
+  permission: 'administer code components'

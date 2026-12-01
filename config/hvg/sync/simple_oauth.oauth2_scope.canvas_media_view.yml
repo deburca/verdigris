@@ -1,18 +1,27 @@
-uuid: 614AB243-FB75-465C-8179-CA8A0DC497F4
+uuid: 5eaac9f7-9c37-489a-8707-9e3131ae4b91
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  enforced:
+    module:
+      - canvas_oauth
+_core:
+  default_config_hash: V_4fttnNfYwcR8XJyuAIzmEqwN5vyKxQvjM3Vy9YR4c
 id: canvas_media_view
 name: 'canvas:media:view'
-description: 'Canvas OAuth scope to view media'
+description: 'Drupal Canvas: View Media'
 grant_types:
   authorization_code:
     status: true
-    description: 'canvas:media:view'
+    description: 'Authorization code access for viewing media'
   refresh_token:
     status: true
-    description: 'canvas:media:view'
+    description: 'Refresh token access for viewing media'
+  client_credentials:
+    status: true
+    description: 'Client credentials access for viewing media'
 umbrella: false
 parent: null
 granularity_id: permission
-granularity_configuration: {  }
+granularity_configuration:
+  permission: 'view media'

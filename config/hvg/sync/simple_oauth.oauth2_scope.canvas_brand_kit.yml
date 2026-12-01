@@ -1,18 +1,27 @@
-uuid: 2BBB0EC5-0F71-4298-B172-054A72D5F642
+uuid: 5b247762-4d60-4047-b5b8-22a1d1ec6570
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  enforced:
+    module:
+      - canvas_oauth
+_core:
+  default_config_hash: mOaHFn4G_5PSBBzwadUCWtnqIA2ggv2Da4gdMIEvUo0
 id: canvas_brand_kit
 name: 'canvas:brand_kit'
-description: 'Canvas OAuth scope for brand kit'
+description: 'Drupal Canvas: Full access to brand kits'
 grant_types:
+  client_credentials:
+    status: true
+    description: 'Client credentials access for brand kits'
   authorization_code:
     status: true
-    description: 'canvas:brand_kit'
+    description: 'Authorization code access for brand kits'
   refresh_token:
     status: true
-    description: 'canvas:brand_kit'
+    description: 'Refresh token access for brand kits'
 umbrella: false
 parent: null
 granularity_id: permission
-granularity_configuration: {  }
+granularity_configuration:
+  permission: 'administer brand kit'

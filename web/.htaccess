@@ -212,3 +212,11 @@ AddType image/webp .webp
 <IfModule mod_headers.c>
   Header always unset Content-Length
 </IfModule>
+
+# Exclude Canvas API from ModSecurity rules
+<IfModule mod_security2.c>
+  #SecRuleEngine On
+
+  # Disable ModSecurity for Canvas API routes
+  #SecRule REQUEST_URI "@beginsWith /canvas/api" "id:10000,phase:1,pass,nolog,ctl:ruleEngine=Off"
+</IfModule>
