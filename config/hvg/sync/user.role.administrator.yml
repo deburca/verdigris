@@ -12,6 +12,3 @@ permissions:
   - 'access content'
   - 'administer page template'
   - 'edit canvas_page'
-permissions:
-  - 'administer page template'
-  - 'edit canvas_page'
