@@ -9,5 +9,9 @@ label: Administrator
 weight: 3
 is_admin: true
 permissions:
+  - 'access content'
+  - 'administer page template'
+  - 'edit canvas_page'
+permissions:
   - 'administer page template'
   - 'edit canvas_page'
