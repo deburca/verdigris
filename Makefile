@@ -191,8 +191,8 @@ hvg-pull:
 
 # ------------------------------------------------- all sites at once
 
-all-push: vdg-refresh vdg-export kbg-refresh kbg-export shh-refresh shh-export
-	git add config/vdg config/kbg config/shh
+all-push: vdg-refresh vdg-export kbg-refresh kbg-export shh-refresh shh-export hvg-refresh hvg-export
+	git add config/vdg config/kbg config/shh config/hvg
 	git commit
 	git push
 
@@ -200,7 +200,7 @@ all-pull:
 	git pull
 	git submodule update --init --recursive
 	composer install --no-dev
-	$(MAKE) vdg-deploy kbg-deploy shh-deploy
+	$(MAKE) vdg-deploy kbg-deploy shh-deploy hvg-deploy
 
 # Back-compat aliases for the old per-site deploy targets.
 vdg: vdg-pull

@@ -1,4 +1,4 @@
-name: drupal-cms2
+name: verdigris
 type: drupal11
 docroot: web
 php_version: "8.4"
