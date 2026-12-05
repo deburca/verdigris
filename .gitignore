@@ -53,6 +53,7 @@
 
 # Ignore Composer dependencies - these should be installed via composer install
 /vendor/
+vendor/
 bin/
 drush/contrib/
 
@@ -168,6 +169,7 @@ web/sites/*/files/*
 docroot/sites/*/files/*
 
 # Private files directory
+private/*
 private_*/*
 sites/*/private_*/
 web/sites/*/private_*/
