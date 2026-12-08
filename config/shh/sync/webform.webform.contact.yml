@@ -42,6 +42,8 @@ elements: |-
     '#type': webform_actions
     '#title': 'Submit button(s)'
     '#submit__label': 'Send message'
+  captcha:
+    '#type': captcha
   privacy_notice:
     '#type': webform_markup
     '#markup': '<p><small>We keep messages sent through this form for 12 months and then permanently delete them. If you would prefer that we do not store your details, please contact us by phone instead.</small></p>'
@@ -165,9 +167,9 @@ settings:
   limit_total_interval: null
   limit_total_message: ''
   limit_total_unique: false
-  limit_user: null
-  limit_user_interval: null
-  limit_user_message: ''
+  limit_user: 3
+  limit_user_interval: 3600
+  limit_user_message: 'Du har sendt for mange beskeder på kort tid. Prøv igen senere.'
   limit_user_unique: false
   entity_limit_total: null
   entity_limit_total_interval: null
@@ -285,10 +287,10 @@ handlers:
       bcc_options: {  }
       cc_mail: ''
       cc_options: {  }
-      from_mail: '[webform_submission:values:email:raw]'
+      from_mail: _default
       from_options: {  }
-      from_name: '[webform_submission:values:name:raw]'
-      reply_to: ''
+      from_name: _default
+      reply_to: '[webform_submission:values:email:raw]'
       return_path: ''
       sender_mail: ''
       sender_name: ''
