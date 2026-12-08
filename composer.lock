@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d11dc6fdf66aa7b61cd69572b1189405",
+    "content-hash": "94aaf759c38e506ceefe49bbfa9a1948",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1911,6 +1911,45 @@
                 "source": "https://github.com/deburca/beeswax/tree/1.9.5"
             },
             "time": "2026-11-25T20:17:25+00:00"
+        },
+        {
+            "name": "deburca/drupal-mail-filter",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/deburca/drupal-mail-filter.git",
+                "reference": "d0846d247b6a019d26afa15b75dbf5615a264c46"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/deburca/drupal-mail-filter/zipball/d0846d247b6a019d26afa15b75dbf5615a264c46",
+                "reference": "d0846d247b6a019d26afa15b75dbf5615a264c46",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/core": "^11.1",
+                "php": ">=8.3"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "installer-name": "mail_filter"
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Stops Drupal sending mail to configured recipient domains.",
+            "keywords": [
+                "drupal",
+                "email",
+                "mail"
+            ],
+            "support": {
+                "issues": "https://github.com/deburca/drupal-mail-filter/issues",
+                "source": "https://github.com/deburca/drupal-mail-filter/tree/1.0.0"
+            },
+            "time": "2026-12-08T08:40:16+00:00",
+            "published-time": "2026-12-08T08:43:41+00:00"
         },
         {
             "name": "defuse/php-encryption",
@@ -23706,5 +23745,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
