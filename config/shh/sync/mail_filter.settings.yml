@@ -1,0 +1,5 @@
+_core:
+  default_config_hash: hOO8yVOcZdKyxgx-H1ac1fucEoK0cnCHmHsOqZAwcTw
+blocked_domains:
+  - example.com
+  - test.com
