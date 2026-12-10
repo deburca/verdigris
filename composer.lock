@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "94aaf759c38e506ceefe49bbfa9a1948",
+    "content-hash": "658ed3b0c697ea8ccc3f1f19815ee45a",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -620,16 +620,16 @@
         },
         {
             "name": "composer/composer",
-            "version": "2.11.3",
+            "version": "2.11.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/composer.git",
-                "reference": "e4a580d4d41edb0eb5a470f441c9780ba49df75f"
+                "reference": "d55fa03e49a8196d671e0a2ad8358b642ae85f2e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/composer/zipball/e4a580d4d41edb0eb5a470f441c9780ba49df75f",
-                "reference": "e4a580d4d41edb0eb5a470f441c9780ba49df75f",
+                "url": "https://api.github.com/repos/composer/composer/zipball/d55fa03e49a8196d671e0a2ad8358b642ae85f2e",
+                "reference": "d55fa03e49a8196d671e0a2ad8358b642ae85f2e",
                 "shasum": ""
             },
             "require": {
@@ -719,7 +719,7 @@
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/composer/issues",
                 "security": "https://github.com/composer/composer/security/policy",
-                "source": "https://github.com/composer/composer/tree/2.11.3"
+                "source": "https://github.com/composer/composer/tree/2.11.4"
             },
             "funding": [
                 {
@@ -731,7 +731,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-24T09:14:18+00:00"
+            "time": "2026-12-09T15:36:26+00:00"
         },
         {
             "name": "composer/installers",
@@ -1949,6 +1949,38 @@
                 "source": "https://github.com/deburca/drupal-mail-filter/tree/1.0.0"
             },
             "time": "2026-12-08T08:40:16+00:00"
+        },
+        {
+            "name": "deburca/zwarte_piet",
+            "version": "v1.2.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/deburca/zwarte_piet.git",
+                "reference": "4bb9280ca6cfa4bff120607d72d5a5dda191434c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/deburca/zwarte_piet/zipball/4bb9280ca6cfa4bff120607d72d5a5dda191434c",
+                "reference": "4bb9280ca6cfa4bff120607d72d5a5dda191434c",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/canvas": "^1",
+                "drupal/cva": "^1"
+            },
+            "conflict": {
+                "drupal/experience_builder": "*"
+            },
+            "type": "drupal-theme",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
+            "support": {
+                "source": "https://github.com/deburca/zwarte_piet/tree/v1.2.2"
+            },
+            "time": "2026-12-10T16:30:20+00:00"
         },
         {
             "name": "defuse/php-encryption",
@@ -7737,27 +7769,27 @@
         },
         {
             "name": "drupal/leaflet",
-            "version": "10.4.13",
+            "version": "10.4.14",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/leaflet.git",
-                "reference": "10.4.13"
+                "reference": "10.4.14"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/leaflet-10.4.13.zip",
-                "reference": "10.4.13",
-                "shasum": "077dd415f4ac2c594655a61983209df3ed61e36a"
+                "url": "https://ftp.drupal.org/files/projects/leaflet-10.4.14.zip",
+                "reference": "10.4.14",
+                "shasum": "e30565b686c4a76cc9b0d701491fab2a649b131c"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11",
-                "drupal/geofield": "^1.31 || ^10.3"
+                "drupal/core": "^10.3 || ^11 || ^12",
+                "drupal/geofield": "^10.3.6"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "10.4.13",
-                    "datestamp": "1791390446",
+                    "version": "10.4.14",
+                    "datestamp": "1796886594",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -7802,6 +7834,10 @@
             ],
             "description": "Integration with the Leaflet map scripting library.",
             "homepage": "https://www.drupal.org/project/leaflet",
+            "keywords": [
+                "Actively maintained",
+                "Content display"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/leaflet",
                 "issues": "https://www.drupal.org/project/issues/leaflet"
@@ -8125,26 +8161,26 @@
         },
         {
             "name": "drupal/menu_link_attributes",
-            "version": "1.11.0",
+            "version": "1.13.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/menu_link_attributes.git",
-                "reference": "8.x-1.11"
+                "reference": "8.x-1.13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/menu_link_attributes-8.x-1.11.zip",
-                "reference": "8.x-1.11",
-                "shasum": "64a3f278355999e83e7498218044329696383766"
+                "url": "https://ftp.drupal.org/files/projects/menu_link_attributes-8.x-1.13.zip",
+                "reference": "8.x-1.13",
+                "shasum": "16626617791841f2525916f42bfeaae9f5cefcb5"
             },
             "require": {
-                "drupal/core": "^11.4"
+                "drupal/core": "^10 || ^11 || ^12"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.11",
-                    "datestamp": "1796808977",
+                    "version": "8.x-1.13",
+                    "datestamp": "1796899945",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8844,28 +8880,28 @@
         },
         {
             "name": "drupal/real_aes",
-            "version": "2.6.0",
+            "version": "2.8.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/real_aes.git",
-                "reference": "8.x-2.6"
+                "reference": "8.x-2.8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/real_aes-8.x-2.6.zip",
-                "reference": "8.x-2.6",
-                "shasum": "c18f40c69beadac60836032a127e53d5c0cd0a57"
+                "url": "https://ftp.drupal.org/files/projects/real_aes-8.x-2.8.zip",
+                "reference": "8.x-2.8",
+                "shasum": "eca522483bfb663d7b9028d1a35b1b957e00a91e"
             },
             "require": {
                 "defuse/php-encryption": "^2.0",
-                "drupal/core": "^8 || ^9 || ^10 || ^11",
+                "drupal/core": "^8 || ^9 || ^10 || ^11 || ^12",
                 "drupal/encrypt": "^3.0"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-2.6",
-                    "datestamp": "1719066076",
+                    "version": "8.x-2.8",
+                    "datestamp": "1796892988",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8892,6 +8928,10 @@
             ],
             "description": "Provides an Authenticated AES encryption method for Encrypt through the Defuse PHP Encryption library.",
             "homepage": "https://www.drupal.org/project/real_aes",
+            "keywords": [
+                "Actively maintained",
+                "Security"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/real_aes"
             }
@@ -11113,22 +11153,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.2",
+            "version": "7.16.x-dev",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
+                "reference": "b0605f32e77a13cf98bc5e75b1d71877b6814e17"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
-                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b0605f32e77a13cf98bc5e75b1d71877b6814e17",
+                "reference": "b0605f32e77a13cf98bc5e75b1d71877b6814e17",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "guzzlehttp/promises": "^2.6.2",
-                "guzzlehttp/psr7": "^2.13.6",
+                "guzzlehttp/promises": "^2.6.1",
+                "guzzlehttp/psr7": "^2.13.5",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -11221,7 +11261,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.2"
+                "source": "https://github.com/guzzle/guzzle/tree/7.16"
             },
             "funding": [
                 {
@@ -11237,7 +11277,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T23:28:22+00:00"
+            "time": "2026-11-20T22:56:33+00:00"
         },
         {
             "name": "guzzlehttp/promises",
