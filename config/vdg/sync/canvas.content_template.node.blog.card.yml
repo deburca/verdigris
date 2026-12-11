@@ -26,7 +26,7 @@ component_tree:
   '0:c8e8a6d9-6b30-4cf0-a8df-299f290da17d':
     uuid: c8e8a6d9-6b30-4cf0-a8df-299f290da17d
     component_id: sdc.quick_silver.card
-    component_version: c313844ff80fde7d
+    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
     inputs:
       background: default
       style: framed

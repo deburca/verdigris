@@ -1,15 +1,13 @@
 uuid: b3583efc-5d48-47f0-a48e-df7a83183500
 langcode: da
-status: true
-dependencies:
-  module:
-    - link
-    - options
-  theme:
-    - beeswax
-active_version: 9ba4baa1476e5856
+status: false
+dependencies: {  }
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+  ea52afaa15a7b1724bbe87459d3427315afc62e5:
     settings:
       prop_field_definitions:
         heading_text:

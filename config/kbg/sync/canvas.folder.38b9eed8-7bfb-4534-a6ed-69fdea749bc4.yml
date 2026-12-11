@@ -3,11 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - canvas.component.sdc.beeswax.card
-    - canvas.component.sdc.beeswax.card-icon
-    - canvas.component.sdc.beeswax.card-logo
-    - canvas.component.sdc.beeswax.card-pricing
-    - canvas.component.sdc.beeswax.card-testimonial
     - canvas.component.sdc.mercury.card
     - canvas.component.sdc.mercury.card-icon
     - canvas.component.sdc.mercury.card-logo
@@ -17,11 +12,6 @@ name: Card
 configEntityTypeId: component
 weight: 0
 items:
-  - sdc.beeswax.card
-  - sdc.beeswax.card-icon
-  - sdc.beeswax.card-logo
-  - sdc.beeswax.card-pricing
-  - sdc.beeswax.card-testimonial
   - sdc.mercury.card
   - sdc.mercury.card-icon
   - sdc.mercury.card-logo

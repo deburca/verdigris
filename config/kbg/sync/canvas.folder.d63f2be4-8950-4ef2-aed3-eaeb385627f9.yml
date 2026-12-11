@@ -4,8 +4,6 @@ status: true
 dependencies:
   config:
     - canvas.component.sdc.beeswax.cta
-    - canvas.component.sdc.beeswax.hero-billboard
-    - canvas.component.sdc.beeswax.hero-side-by-side
     - canvas.component.sdc.mercury.cta
     - canvas.component.sdc.mercury.hero-billboard
     - canvas.component.sdc.mercury.hero-blog
@@ -15,8 +13,6 @@ configEntityTypeId: component
 weight: 0
 items:
   - sdc.beeswax.cta
-  - sdc.beeswax.hero-billboard
-  - sdc.beeswax.hero-side-by-side
   - sdc.mercury.cta
   - sdc.mercury.hero-billboard
   - sdc.mercury.hero-blog

@@ -9,7 +9,7 @@ dependencies:
     - mercury
 _core:
   default_config_hash: JLo_rwwFSWYCSaCfnLcMalMqbmpb7teeI3IMFGAwzW4
-active_version: 9ba4baa1476e5856
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings:

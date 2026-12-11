@@ -48,7 +48,7 @@ component_tree:
     slot: header_slot
     uuid: f08be9dc-e328-4cb7-9499-df6db9bd8900
     component_id: sdc.quick_silver.heading
-    component_version: 9ba4baa1476e5856
+    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
     inputs:
       heading_text:
         sourceType: entity-field
