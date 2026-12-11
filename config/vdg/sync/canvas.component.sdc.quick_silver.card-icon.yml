@@ -10,7 +10,7 @@ dependencies:
     - text
   theme:
     - quick_silver
-active_version: 65aac92c6edf2380
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings:

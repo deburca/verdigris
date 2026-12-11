@@ -7,7 +7,7 @@ dependencies:
     - options
   theme:
     - quick_silver
-active_version: 0ca665b3987e81dd
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings:

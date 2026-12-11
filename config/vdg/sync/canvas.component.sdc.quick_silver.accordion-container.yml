@@ -4,7 +4,7 @@ status: true
 dependencies:
   theme:
     - quick_silver
-active_version: 6d6367123c15a82a
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings:

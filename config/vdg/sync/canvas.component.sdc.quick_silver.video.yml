@@ -16,7 +16,7 @@ dependencies:
     - media_library
   theme:
     - quick_silver
-active_version: f15c8b7cc3a24a25
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings:
