@@ -1,13 +1,23 @@
 uuid: b10187f1-4728-4905-9a62-cdbdc2267327
 langcode: da
-status: false
-dependencies: {  }
-active_version: fallback
+status: true
+dependencies:
+  config:
+    - field.field.media.image.field_media_image
+    - field.field.media.svg_image.field_media_svg_image
+    - image.style.canvas_parametrized_width
+    - media.type.image
+    - media.type.svg_image
+  module:
+    - file
+    - media
+    - media_library
+    - options
+  theme:
+    - beeswax
+active_version: 7f6c40ea90b84edc
 versioned_properties:
   active:
-    settings:
-      last_active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
     settings:
       prop_field_definitions:
         heading_text:

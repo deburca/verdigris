@@ -27,7 +27,7 @@ component_tree:
     slot: null
     uuid: 92e68054-9f78-4420-8752-96ec693d2fa9
     component_id: block.system_breadcrumb_block
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: ad6359c331fc7c45
     inputs:
       label: Breadcrumbs
       label_display: '0'
@@ -38,7 +38,7 @@ component_tree:
     slot: null
     uuid: b436211b-95ef-40ea-987a-e7b0f5782e33
     component_id: sdc.beeswax.section
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: a917d5c9be8f2830
     inputs:
       width: 75%
       columns: '100'
@@ -65,7 +65,7 @@ component_tree:
     slot: header_slot
     uuid: f08be9dc-e328-4cb7-9499-df6db9bd8900
     component_id: sdc.beeswax.heading
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 9ba4baa1476e5856
     inputs:
       heading_text:
         sourceType: entity-field
@@ -82,7 +82,7 @@ component_tree:
     slot: main_slot
     uuid: caa1e4b2-d58b-4140-b99b-ab3e1ce55ad5
     component_id: sdc.beeswax.text
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 16c79c28a4108f9b
     inputs:
       text:
         sourceType: entity-field

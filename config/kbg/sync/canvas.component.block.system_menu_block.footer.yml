@@ -44,7 +44,7 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
+  075503dbc228a45c:
     settings:
       default_settings:
         id: 'system_menu_block:footer'
@@ -56,7 +56,7 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
+  68bdb40e1ac48125:
     settings:
       default_settings:
         id: 'system_menu_block:footer'

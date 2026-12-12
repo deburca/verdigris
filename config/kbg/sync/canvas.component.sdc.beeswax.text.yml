@@ -1,13 +1,17 @@
 uuid: 61a65796-b637-49e0-bc4b-296687530c35
 langcode: da
-status: false
-dependencies: {  }
-active_version: fallback
+status: true
+dependencies:
+  config:
+    - filter.format.canvas_html_block
+  module:
+    - options
+    - text
+  theme:
+    - beeswax
+active_version: 16c79c28a4108f9b
 versioned_properties:
   active:
-    settings:
-      last_active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
     settings:
       prop_field_definitions:
         text:
