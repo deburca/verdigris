@@ -6,8 +6,8 @@ active_version: fallback
 versioned_properties:
   active:
     settings:
-      last_active_version: 16c79c28a4108f9b
-  16c79c28a4108f9b:
+      last_active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+  ea52afaa15a7b1724bbe87459d3427315afc62e5:
     settings:
       prop_field_definitions:
         text:

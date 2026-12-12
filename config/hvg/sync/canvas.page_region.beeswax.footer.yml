@@ -14,7 +14,7 @@ component_tree:
   '0:a3bbaff8-da29-414b-b0c2-050ccc3e9446':
     uuid: a3bbaff8-da29-414b-b0c2-050ccc3e9446
     component_id: sdc.beeswax.footer
-    component_version: d696cea1796b650e
+    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
     inputs:
       align: true
   '0:footer_first:0:fd810ca7-25d7-4d9e-af15-b61ebda444aa':
@@ -22,7 +22,7 @@ component_tree:
     slot: footer_first
     uuid: fd810ca7-25d7-4d9e-af15-b61ebda444aa
     component_id: block.system_branding_block
-    component_version: 7d528e00f56b3abf
+    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
     inputs:
       label: 'Site branding'
       label_display: '0'

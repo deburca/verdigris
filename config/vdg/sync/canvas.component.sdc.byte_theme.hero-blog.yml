@@ -17,7 +17,7 @@ dependencies:
     - byte_theme
 _core:
   default_config_hash: 1e-pZhdwD_0Q3EXq9fIGymxLbTK3F5w7cBGGcjYaiJA
-active_version: af16cffe0dc9f59c
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings:

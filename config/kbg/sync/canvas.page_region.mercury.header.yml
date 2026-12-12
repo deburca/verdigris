@@ -19,7 +19,7 @@ component_tree:
   '0:3b448d2f-f191-44cb-8189-2362dbf3fe18':
     uuid: 3b448d2f-f191-44cb-8189-2362dbf3fe18
     component_id: sdc.mercury.navbar
-    component_version: 3149f199d66bbc29
+    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
     inputs:
       menu_align: right
   '0:logo:0:032b3150-7557-468a-ba40-d1c8fdc27f11':
@@ -27,7 +27,7 @@ component_tree:
     slot: logo
     uuid: 032b3150-7557-468a-ba40-d1c8fdc27f11
     component_id: block.system_branding_block
-    component_version: b168140fdcaebae5
+    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
     inputs:
       label: 'Site branding'
       label_display: '0'
@@ -39,7 +39,7 @@ component_tree:
     slot: navigation
     uuid: 6d13ceff-24ca-47d3-9a3b-10bc48480618
     component_id: block.system_menu_block.main
-    component_version: 023ff7ba63f80798
+    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
     inputs:
       label: 'Main navigation'
       label_display: '0'

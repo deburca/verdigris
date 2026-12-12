@@ -15,7 +15,7 @@ versioned_properties:
         provider: shh_main_navigation
     fallback_metadata:
       slot_definitions: null
-  4f64dab8c8617e55:
+  ea52afaa15a7b1724bbe87459d3427315afc62e5:
     settings:
       default_settings:
         id: shh_navbar

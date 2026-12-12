@@ -9,7 +9,7 @@ dependencies:
     - mercury
 _core:
   default_config_hash: TU05n9F1iRXQAs9Zs36xQLLdw7Q_FAGKfqVjhwRKbP0
-active_version: 0ca665b3987e81dd
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings:
@@ -108,7 +108,7 @@ versioned_properties:
           derived_schema_metadata: {  }
     fallback_metadata:
       slot_definitions: {  }
-  8c253a9827f0ca84:
+  ea52afaa15a7b1724bbe87459d3427315afc62e5:
     settings:
       prop_field_definitions:
         variant:

@@ -4,7 +4,7 @@ status: true
 dependencies:
   module:
     - system
-active_version: 7d528e00f56b3abf
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings:

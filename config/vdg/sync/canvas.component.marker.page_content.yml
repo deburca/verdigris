@@ -2,7 +2,7 @@ uuid: 32347f9d-bbf8-472a-b8c3-58b7a68d6b11
 langcode: en
 status: true
 dependencies: {  }
-active_version: 3b12c0b99a6caecc
+active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
 versioned_properties:
   active:
     settings: {  }

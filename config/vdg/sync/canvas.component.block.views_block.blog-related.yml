@@ -32,7 +32,7 @@ versioned_properties:
         items_per_page: null
     fallback_metadata:
       slot_definitions: null
-  d30c747ee7b1d2d7:
+  ea52afaa15a7b1724bbe87459d3427315afc62e5:
     settings:
       default_settings:
         id: 'views_block:blog-related'

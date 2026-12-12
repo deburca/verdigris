@@ -13,7 +13,7 @@ component_tree:
   '0:657f46fb-63fe-4711-b3d8-1cb7dff6661c':
     uuid: 657f46fb-63fe-4711-b3d8-1cb7dff6661c
     component_id: block.shh_footer
-    component_version: 6626018d1fcd2728
+    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
     inputs:
       label: 'SHH footer (hestehoj:footer)'
       label_display: '0'
