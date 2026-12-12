@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - canvas.component.marker.empty_slot
     - canvas.component.marker.page_content
     - canvas.component.sdc.hivelog.stat-tile
     - canvas.component.sdc.navigation.message
@@ -12,6 +13,7 @@ name: Other
 configEntityTypeId: component
 weight: 0
 items:
+  - marker.empty_slot
   - marker.page_content
   - sdc.hivelog.stat-tile
   - sdc.navigation.message

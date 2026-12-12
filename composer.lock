@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "352c5fb80dd20fae100e4451e192d2aa",
+    "content-hash": "dc75f31ba46ef14979c0862647bfba1a",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1879,26 +1879,24 @@
         },
         {
             "name": "deburca/beeswax",
-            "version": "1.9.5",
+            "version": "1.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/beeswax.git",
-                "reference": "7c650cfec6d4bda4d4c0035401a7a8020f55ed8f"
+                "reference": "0e6792435bf35376f5ea3f62ce337fae127524bf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/beeswax/zipball/7c650cfec6d4bda4d4c0035401a7a8020f55ed8f",
-                "reference": "7c650cfec6d4bda4d4c0035401a7a8020f55ed8f",
+                "url": "https://api.github.com/repos/deburca/beeswax/zipball/0e6792435bf35376f5ea3f62ce337fae127524bf",
+                "reference": "0e6792435bf35376f5ea3f62ce337fae127524bf",
                 "shasum": ""
             },
             "require": {
+                "drupal/canvas": "^1",
                 "drupal/cva": "^1"
             },
             "conflict": {
                 "drupal/experience_builder": "*"
-            },
-            "require-dev": {
-                "drupal/canvas": "^1"
             },
             "type": "drupal-theme",
             "notification-url": "https://packagist.org/downloads/",
@@ -1908,9 +1906,10 @@
             "description": "A Drupal theme with a bee and honey identity: a skin for HiveLog pages and account pages, a component-based design system (Tailwind CSS, SDC) and a faint honeycomb background.",
             "support": {
                 "issues": "https://github.com/deburca/beeswax/issues",
-                "source": "https://github.com/deburca/beeswax/tree/1.9.5"
+                "source": "https://github.com/deburca/beeswax/tree/1.10.0"
             },
-            "time": "2026-11-25T20:17:25+00:00"
+            "time": "2026-12-12T20:51:52+00:00",
+            "published-time": "2026-12-12T20:52:00+00:00"
         },
         {
             "name": "deburca/drupal-mail-filter",

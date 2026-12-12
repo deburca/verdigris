@@ -241,7 +241,7 @@
         "composer/composer": "^2.8",
         "composer/installers": "^2.3",
         "cweagans/composer-patches": "^2.0",
-        "deburca/beeswax": "^1.0",
+        "deburca/beeswax": "^1.10",
         "deburca/drupal-mail-filter": "^1.0",
         "deburca/hestehoj": "^1.2.7",
         "deburca/quick_silver": "^2.1.2",
