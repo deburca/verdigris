@@ -1,0 +1,11 @@
+uuid: 75ae449b-630e-4531-ba28-b90ab1951914
+langcode: da
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.hestehoj.video
+name: Media
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.hestehoj.video

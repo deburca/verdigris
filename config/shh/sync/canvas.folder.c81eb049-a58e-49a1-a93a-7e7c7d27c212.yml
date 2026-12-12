@@ -6,6 +6,7 @@ dependencies:
     - canvas.component.sdc.hestehoj.accordion
     - canvas.component.sdc.hestehoj.accordion-container
     - canvas.component.sdc.hestehoj.footer
+    - canvas.component.sdc.hestehoj.grid
     - canvas.component.sdc.hestehoj.group
     - canvas.component.sdc.hestehoj.navbar
     - canvas.component.sdc.hestehoj.section
@@ -23,6 +24,7 @@ items:
   - sdc.hestehoj.accordion
   - sdc.hestehoj.accordion-container
   - sdc.hestehoj.footer
+  - sdc.hestehoj.grid
   - sdc.hestehoj.group
   - sdc.hestehoj.navbar
   - sdc.hestehoj.section
