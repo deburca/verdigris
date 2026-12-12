@@ -36,14 +36,14 @@ component_tree:
   '0:92e68054-9f78-4420-8752-96ec693d2fa9':
     uuid: 92e68054-9f78-4420-8752-96ec693d2fa9
     component_id: block.system_breadcrumb_block
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: ad6359c331fc7c45
     inputs:
       label: Breadcrumbs
       label_display: '0'
   '1:14f8bf3e-e882-48fb-ba4e-83e932f0748b':
     uuid: 14f8bf3e-e882-48fb-ba4e-83e932f0748b
     component_id: sdc.quick_silver.hero-blog
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: af16cffe0dc9f59c
     inputs:
       heading_text:
         sourceType: entity-field
@@ -61,7 +61,7 @@ component_tree:
   '2:ea40592d-2c03-45e8-9c19-a66a96a59ec9':
     uuid: ea40592d-2c03-45e8-9c19-a66a96a59ec9
     component_id: sdc.quick_silver.section
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: a917d5c9be8f2830
     inputs:
       width: 75%
       columns: '100'
@@ -78,7 +78,7 @@ component_tree:
     slot: footer_slot
     uuid: 53ca937b-82dc-4b92-9440-7c4db38d5959
     component_id: block.views_block.related_tags-tags
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 4615de48dbc05936
     inputs:
       label: 'Related tags'
       label_display: '0'
@@ -89,7 +89,7 @@ component_tree:
     slot: main_slot
     uuid: caa1e4b2-d58b-4140-b99b-ab3e1ce55ad5
     component_id: sdc.quick_silver.text
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 16c79c28a4108f9b
     inputs:
       text:
         sourceType: entity-field
@@ -101,7 +101,7 @@ component_tree:
     slot: main_slot
     uuid: 024a2bc3-6bd9-4998-a9a7-1c91058e5cf0
     component_id: block.views_block.related_tags-tags
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 4615de48dbc05936
     inputs:
       label: 'Related tags'
       label_display: '0'
@@ -112,7 +112,7 @@ component_tree:
     slot: main_slot
     uuid: 8de7f8d5-b2d1-4122-9873-73f0d5175dba
     component_id: block.views_block.related_tags-tags
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 4615de48dbc05936
     inputs:
       label: 'Related tags'
       label_display: '0'
@@ -123,7 +123,7 @@ component_tree:
     slot: main_slot
     uuid: 4ef60703-3e43-4896-9081-a8a6dec3eb30
     component_id: block.views_block.related_tags-tags
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 4615de48dbc05936
     inputs:
       label: 'Related tags'
       label_display: '0'
@@ -134,7 +134,7 @@ component_tree:
     slot: main_slot
     uuid: 94a90e5a-96d6-47c5-9aba-3fdb44b7dc9e
     component_id: block.views_block.related_tags-tags
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 4615de48dbc05936
     inputs:
       label: 'Related tags'
       label_display: '0'
@@ -143,7 +143,7 @@ component_tree:
   '3:2062b041-7d35-4651-b367-961082b8e6be':
     uuid: 2062b041-7d35-4651-b367-961082b8e6be
     component_id: sdc.quick_silver.section
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: a917d5c9be8f2830
     inputs:
       width: 100%
       columns: '100'
@@ -161,7 +161,7 @@ component_tree:
     slot: header_slot
     uuid: 7fa5ac0f-2b15-4140-822f-7961d96f8676
     component_id: sdc.quick_silver.heading
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: d7c6acbc91a60ac1
     inputs:
       heading_text: 'More insights'
       level: 2
@@ -173,7 +173,7 @@ component_tree:
     slot: main_slot
     uuid: 4748d14a-127a-49d8-9165-b7c7144041c0
     component_id: block.views_block.blog-related
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: d30c747ee7b1d2d7
     inputs:
       label: 'Blog: Related blog posts'
       label_display: '0'
@@ -182,7 +182,7 @@ component_tree:
   '4:eab0563f-eaa7-4025-9211-37801693f8a7':
     uuid: eab0563f-eaa7-4025-9211-37801693f8a7
     component_id: block.views_block.related_tags-tags
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 4615de48dbc05936
     inputs:
       label: 'Related tags'
       label_display: '0'
@@ -191,7 +191,7 @@ component_tree:
   '5:9d4437b3-f01b-42c1-98cf-af583b4e4bfc':
     uuid: 9d4437b3-f01b-42c1-98cf-af583b4e4bfc
     component_id: block.views_block.related_tags-tags
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 4615de48dbc05936
     inputs:
       label: 'Related tags'
       label_display: '0'
@@ -200,7 +200,7 @@ component_tree:
   '6:4305752c-db60-48dc-837b-c7a12dd656fe':
     uuid: 4305752c-db60-48dc-837b-c7a12dd656fe
     component_id: sdc.quick_silver.cta
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 7f6c40ea90b84edc
     inputs:
       heading_text: 'Get ready to transform your operations'
       level: 2
@@ -212,7 +212,7 @@ component_tree:
     slot: actions
     uuid: 766d0781-cae3-471f-8d43-0f5f27659fbb
     component_id: sdc.quick_silver.button
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 0ca665b3987e81dd
     inputs:
       variant: primary
       label: 'Get started'
@@ -225,7 +225,7 @@ component_tree:
     slot: actions
     uuid: f61ffe08-6016-458e-b19f-7bef09f26382
     component_id: sdc.quick_silver.button
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 0ca665b3987e81dd
     inputs:
       variant: secondary
       label: 'Learn more'

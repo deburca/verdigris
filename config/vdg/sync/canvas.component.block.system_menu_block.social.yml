@@ -22,7 +22,7 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
+  e861cf0cf3260605:
     settings:
       default_settings:
         id: 'system_menu_block:social'
@@ -34,7 +34,7 @@ versioned_properties:
         expand_all_items: false
     fallback_metadata:
       slot_definitions: null
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
+  61f1f0168c94b6b6:
     settings:
       default_settings:
         id: 'system_menu_block:social'

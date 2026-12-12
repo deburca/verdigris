@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "658ed3b0c697ea8ccc3f1f19815ee45a",
+    "content-hash": "8f2412d87b4e7b7223893e17c3457a98",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1949,6 +1949,75 @@
                 "source": "https://github.com/deburca/drupal-mail-filter/tree/1.0.0"
             },
             "time": "2026-12-08T08:40:16+00:00"
+        },
+        {
+            "name": "deburca/hestehoj",
+            "version": "v1.2.7",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/deburca/hestehoj.git",
+                "reference": "cb5ec52dda475140f086e1fbf2e0800d5322940f"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/deburca/hestehoj/zipball/cb5ec52dda475140f086e1fbf2e0800d5322940f",
+                "reference": "cb5ec52dda475140f086e1fbf2e0800d5322940f",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/canvas": "^1"
+            },
+            "conflict": {
+                "drupal/experience_builder": "*"
+            },
+            "type": "drupal-theme",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
+            "support": {
+                "issues": "https://github.com/deburca/hestehoj/issues",
+                "source": "https://github.com/deburca/hestehoj/tree/v1.2.7"
+            },
+            "time": "2026-12-11T09:47:30+00:00",
+            "published-time": "2026-12-11T18:53:31+00:00"
+        },
+        {
+            "name": "deburca/quick_silver",
+            "version": "v2.1.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/deburca/quick_silver.git",
+                "reference": "53a096a3dfaa41ee7ff7b52ccfbd2d6969d84b56"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/deburca/quick_silver/zipball/53a096a3dfaa41ee7ff7b52ccfbd2d6969d84b56",
+                "reference": "53a096a3dfaa41ee7ff7b52ccfbd2d6969d84b56",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/cva": "^1"
+            },
+            "conflict": {
+                "drupal/experience_builder": "*"
+            },
+            "require-dev": {
+                "drupal/canvas": "^1"
+            },
+            "type": "drupal-theme",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
+            "support": {
+                "issues": "https://github.com/deburca/quick_silver/issues",
+                "source": "https://github.com/deburca/quick_silver/tree/v2.1.2"
+            },
+            "time": "2026-12-12T19:06:09+00:00",
+            "published-time": "2026-12-12T19:06:18+00:00"
         },
         {
             "name": "deburca/zwarte_piet",
@@ -23793,5 +23862,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

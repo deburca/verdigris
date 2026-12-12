@@ -17,7 +17,7 @@ component_tree:
   '0:ad5213d0-bc69-4993-a69b-279b8b50aa4b':
     uuid: ad5213d0-bc69-4993-a69b-279b8b50aa4b
     component_id: sdc.quick_silver.navbar
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 3149f199d66bbc29
     inputs:
       menu_align: center
   '0:logo:0:920fa2bc-2751-4a31-8d0a-0a0219bd4688':
@@ -25,7 +25,7 @@ component_tree:
     slot: logo
     uuid: 920fa2bc-2751-4a31-8d0a-0a0219bd4688
     component_id: block.system_branding_block
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 7d528e00f56b3abf
     inputs:
       label: 'Site branding'
       label_display: '0'
@@ -37,7 +37,7 @@ component_tree:
     slot: navigation
     uuid: a45489c0-30a2-4590-97ed-55f5b95f4b95
     component_id: block.system_menu_block.main
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 322535c0078cf59c
     inputs:
       label: 'Main navigation'
       label_display: '0'

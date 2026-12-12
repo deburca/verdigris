@@ -7,7 +7,7 @@ dependencies:
     - options
   theme:
     - quick_silver
-active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+active_version: 0ca665b3987e81dd
 versioned_properties:
   active:
     settings:
@@ -106,7 +106,7 @@ versioned_properties:
           derived_schema_metadata: {  }
     fallback_metadata:
       slot_definitions: {  }
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
+  8c253a9827f0ca84:
     settings:
       prop_field_definitions:
         variant:

@@ -30,7 +30,7 @@ versioned_properties:
         items_per_page: null
     fallback_metadata:
       slot_definitions: null
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
+  4615de48dbc05936:
     settings:
       default_settings:
         id: 'views_block:related_tags-tags'
