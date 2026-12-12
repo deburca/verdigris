@@ -2021,16 +2021,16 @@
         },
         {
             "name": "deburca/zwarte_piet",
-            "version": "v1.2.2",
+            "version": "v1.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/zwarte_piet.git",
-                "reference": "4bb9280ca6cfa4bff120607d72d5a5dda191434c"
+                "reference": "118c53650112f25d9e7428ebed15da90ef0f7093"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/zwarte_piet/zipball/4bb9280ca6cfa4bff120607d72d5a5dda191434c",
-                "reference": "4bb9280ca6cfa4bff120607d72d5a5dda191434c",
+                "url": "https://api.github.com/repos/deburca/zwarte_piet/zipball/118c53650112f25d9e7428ebed15da90ef0f7093",
+                "reference": "118c53650112f25d9e7428ebed15da90ef0f7093",
                 "shasum": ""
             },
             "require": {
@@ -2047,9 +2047,10 @@
             ],
             "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
             "support": {
-                "source": "https://github.com/deburca/zwarte_piet/tree/v1.2.2"
+                "source": "https://github.com/deburca/zwarte_piet/tree/v1.2.3"
             },
-            "time": "2026-12-10T16:30:20+00:00"
+            "time": "2026-12-12T19:25:21+00:00",
+            "published-time": "2026-12-12T19:25:30+00:00"
         },
         {
             "name": "defuse/php-encryption",
