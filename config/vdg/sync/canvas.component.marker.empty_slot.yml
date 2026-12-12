@@ -1,11 +1,11 @@
-uuid: f4f64c22-6b78-42a6-9fdd-3d0566401269
+uuid: 117035bd-03a7-469a-8b73-7db25238fe68
 langcode: en
 status: false
 dependencies:
   enforced:
     module:
       - canvas
-active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+active_version: 3b12c0b99a6caecc
 versioned_properties:
   active:
     settings: {  }
