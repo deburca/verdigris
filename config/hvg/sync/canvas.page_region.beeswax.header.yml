@@ -19,7 +19,7 @@ component_tree:
   '0:00748ed3-029f-419e-b38e-620c1d5e6d1d':
     uuid: 00748ed3-029f-419e-b38e-620c1d5e6d1d
     component_id: sdc.beeswax.navbar
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 3149f199d66bbc29
     inputs:
       menu_align: right
   '0:links:0:565f1a20-7d83-4536-99d5-2e60352d6587':
@@ -27,7 +27,7 @@ component_tree:
     slot: links
     uuid: 565f1a20-7d83-4536-99d5-2e60352d6587
     component_id: sdc.beeswax.button
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 0ca665b3987e81dd
     inputs:
       variant: primary
       label: 'Try the demo'
@@ -41,7 +41,7 @@ component_tree:
     slot: logo
     uuid: d83f4233-cf11-48a7-9b16-ae1498295f7e
     component_id: block.system_branding_block
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 7d528e00f56b3abf
     inputs:
       label: 'Site branding'
       label_display: '0'
@@ -53,7 +53,7 @@ component_tree:
     slot: navigation
     uuid: dbb6c521-a9f2-4558-b3c6-d0e7b3dc42f5
     component_id: block.system_menu_block.main
-    component_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+    component_version: 322535c0078cf59c
     inputs:
       label: 'Main navigation'
       label_display: '0'
