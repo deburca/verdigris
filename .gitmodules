@@ -1,6 +1,0 @@
-[submodule "web/themes/custom/quick_silver"]
-	path = web/themes/custom/quick_silver
-	url = git@github.com:deburca/quick_silver
-[submodule "web/themes/custom/hestehoj"]
-	path = web/themes/custom/hestehoj
-	url = git@github.com:deburca/hestehoj
