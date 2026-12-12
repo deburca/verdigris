@@ -1,14 +1,15 @@
 uuid: e50accd7-f2b6-42be-a9e3-2b4810091ae3
 langcode: en
-status: true
-dependencies:
-  theme:
-    - mercury
+status: false
+dependencies: {  }
 _core:
   default_config_hash: K9O7_fh4A3gKPx_UU2qn0vosz3ckrpdOlruhW5ZfLI8
-active_version: d696cea1796b650e
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: d696cea1796b650e
+  d696cea1796b650e:
     settings:
       prop_field_definitions:
         align:

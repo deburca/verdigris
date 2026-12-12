@@ -1,0 +1,23 @@
+uuid: a1ce5f67-e26c-44df-a01c-bbd0b7c001c2
+langcode: da
+status: true
+dependencies:
+  config:
+    - canvas.component.marker.page_content
+    - canvas.component.theme_page_template.zwarte_piet
+id: theme_zwarte_piet
+label: 'Zwarte Piet theme'
+description: null
+component_tree:
+  c1f80d1e-17fa-493b-a6ba-9ef6acb9e835:
+    uuid: c1f80d1e-17fa-493b-a6ba-9ef6acb9e835
+    component_id: theme_page_template.zwarte_piet
+    component_version: 15fe1e06320b1035
+    inputs: {  }
+  bb4aba71-75a7-4f15-bff2-5bddbaf5126d:
+    parent_uuid: c1f80d1e-17fa-493b-a6ba-9ef6acb9e835
+    slot: content
+    uuid: bb4aba71-75a7-4f15-bff2-5bddbaf5126d
+    component_id: marker.page_content
+    component_version: 3b12c0b99a6caecc
+    inputs: {  }

@@ -7,3 +7,87 @@ definitions:
     weight: 0
     expanded: false
     enabled: false
+  hivelog__admin:
+    menu_name: main
+    parent: ''
+    weight: 10
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:apiaries':
+    menu_name: main
+    parent: hivelog.admin
+    weight: 0
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:hives':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 1
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:inspections':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 2
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:queens':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 3
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:reminders':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 3
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:queen_observations':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 4
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:calendar_actions':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 5
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:inventory_items':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 5
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:inventory_purchases':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 6
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:products':
+    menu_name: main
+    parent: 'hivelog.nav_item:apiaries'
+    weight: 7
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:insights':
+    menu_name: main
+    parent: hivelog.admin
+    weight: 8
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:collective_api_clients':
+    menu_name: main
+    parent: 'hivelog.nav_item:insights'
+    weight: 9
+    expanded: false
+    enabled: false
+  'hivelog__nav_item:nexus_ai_provider_configs':
+    menu_name: main
+    parent: 'hivelog.nav_item:insights'
+    weight: 10
+    expanded: false
+    enabled: false

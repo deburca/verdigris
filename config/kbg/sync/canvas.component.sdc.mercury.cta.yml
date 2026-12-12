@@ -1,25 +1,15 @@
 uuid: 39ceb5c4-7eea-415a-ad0b-eacb38fa90f4
 langcode: en
-status: true
-dependencies:
-  config:
-    - field.field.media.image.field_media_image
-    - field.field.media.svg_image.field_media_svg_image
-    - image.style.canvas_parametrized_width
-    - media.type.image
-    - media.type.svg_image
-  module:
-    - file
-    - media
-    - media_library
-    - options
-  theme:
-    - mercury
+status: false
+dependencies: {  }
 _core:
   default_config_hash: dtMlh5WtRUCBWvVT0nwGXgw1Lnj-yV3Rv6DfizZHgrs
-active_version: 7f6c40ea90b84edc
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: 7f6c40ea90b84edc
+  7f6c40ea90b84edc:
     settings:
       prop_field_definitions:
         heading_text:

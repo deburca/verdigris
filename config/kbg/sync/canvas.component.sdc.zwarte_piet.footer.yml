@@ -1,0 +1,37 @@
+uuid: ae02536a-9d5c-4e91-b35f-0921c44e0d86
+langcode: da
+status: true
+dependencies:
+  theme:
+    - zwarte_piet
+active_version: d696cea1796b650e
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        align:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions:
+        footer_first:
+          title: 'Branding & Social'
+        footer_last:
+          title: 'Call to action'
+        footer_utility_first:
+          title: 'Utility links'
+        footer_utility_last:
+          title: 'Copyright text'
+label: Footer
+id: sdc.zwarte_piet.footer
+provider: zwarte_piet
+source: sdc
+source_local_id: 'zwarte_piet:footer'
