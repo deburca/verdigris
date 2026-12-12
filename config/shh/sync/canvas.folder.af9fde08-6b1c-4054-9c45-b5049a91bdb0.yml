@@ -8,11 +8,6 @@ dependencies:
     - canvas.component.sdc.hestehoj.card-logo
     - canvas.component.sdc.hestehoj.card-pricing
     - canvas.component.sdc.hestehoj.card-testimonial
-    - canvas.component.sdc.mercury.card
-    - canvas.component.sdc.mercury.card-icon
-    - canvas.component.sdc.mercury.card-logo
-    - canvas.component.sdc.mercury.card-pricing
-    - canvas.component.sdc.mercury.card-testimonial
 name: Card
 configEntityTypeId: component
 weight: 0
@@ -22,8 +17,3 @@ items:
   - sdc.hestehoj.card-logo
   - sdc.hestehoj.card-pricing
   - sdc.hestehoj.card-testimonial
-  - sdc.mercury.card
-  - sdc.mercury.card-icon
-  - sdc.mercury.card-logo
-  - sdc.mercury.card-pricing
-  - sdc.mercury.card-testimonial
