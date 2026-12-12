@@ -1,16 +1,15 @@
 uuid: 57c9f3de-f2bc-45f3-a65d-65f7561c9abe
 langcode: en
-status: true
-dependencies:
-  module:
-    - options
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: NQ7BHRquJYqeDVgGfjxtrGHvqJOA3KAlG73GlXoXt0A
-active_version: 3149f199d66bbc29
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: 3149f199d66bbc29
+  3149f199d66bbc29:
     settings:
       prop_field_definitions:
         menu_align:

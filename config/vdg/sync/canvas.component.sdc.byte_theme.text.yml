@@ -1,19 +1,15 @@
 uuid: 229c7d3d-6ccc-4d71-a8c3-3b532a15c913
 langcode: en
-status: true
-dependencies:
-  config:
-    - filter.format.canvas_html_block
-  module:
-    - options
-    - text
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: cja0ZcVYQFYTFoe1-SkR2BKKgz5r2pSQDXBD4jYakJU
-active_version: 16c79c28a4108f9b
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: 16c79c28a4108f9b
+  16c79c28a4108f9b:
     settings:
       prop_field_definitions:
         text:

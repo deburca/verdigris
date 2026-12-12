@@ -1,14 +1,15 @@
 uuid: 246f7620-4bc1-4239-9dd6-9747062aa97b
 langcode: en
-status: true
-dependencies:
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: 82zByU9k8agU5Nt3z54ozQRHe0Y_mWKOwNFsO1GthuU
-active_version: d696cea1796b650e
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: d696cea1796b650e
+  d696cea1796b650e:
     settings:
       prop_field_definitions:
         align:

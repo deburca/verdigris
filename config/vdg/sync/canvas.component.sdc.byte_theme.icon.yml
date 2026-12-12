@@ -1,16 +1,15 @@
 uuid: e2258928-bdae-4d16-8f3b-b4983d450cbc
 langcode: en
-status: true
-dependencies:
-  module:
-    - options
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: BCnELEF6NMvhGeN9D23dzQ6EGtvo-3RnL8p7kmF7Elw
-active_version: 7d2cdaeca3752d68
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: 7d2cdaeca3752d68
+  7d2cdaeca3752d68:
     settings:
       prop_field_definitions:
         icon:

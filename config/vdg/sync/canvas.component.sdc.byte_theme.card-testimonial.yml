@@ -1,26 +1,15 @@
 uuid: 54e20536-2f5a-4cee-a84e-0a62e2da4a80
 langcode: en
-status: true
-dependencies:
-  config:
-    - field.field.media.image.field_media_image
-    - field.field.media.svg_image.field_media_svg_image
-    - image.style.canvas_parametrized_width
-    - media.type.image
-    - media.type.svg_image
-  module:
-    - file
-    - link
-    - media
-    - media_library
-    - options
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: MA6k58jcr8wFaCFF4nPs1A32oh5ik1saC7hdSr83taY
-active_version: 1cfce5d019a22099
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: 1cfce5d019a22099
+  1cfce5d019a22099:
     settings:
       prop_field_definitions:
         text:

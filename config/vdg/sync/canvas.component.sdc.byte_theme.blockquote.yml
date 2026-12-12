@@ -1,16 +1,15 @@
 uuid: f88695df-1879-4b0b-81ae-85d7b968af0e
 langcode: en
-status: true
-dependencies:
-  module:
-    - link
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: 75-zC-Qpox-dV4vd69Wc0qn12GoaRaWo---ittPA3dU
-active_version: cc5b33810a04e564
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: cc5b33810a04e564
+  cc5b33810a04e564:
     settings:
       prop_field_definitions:
         text:

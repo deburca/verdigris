@@ -1,25 +1,15 @@
 uuid: 75e6a90f-a21d-4d65-a77d-78efc1e3de64
 langcode: en
-status: true
-dependencies:
-  config:
-    - field.field.media.image.field_media_image
-    - field.field.media.svg_image.field_media_svg_image
-    - image.style.canvas_parametrized_width
-    - media.type.image
-    - media.type.svg_image
-  module:
-    - file
-    - media
-    - media_library
-    - options
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: Jfa8KJ3y_TzFXHqIz5kHDqsXF_etIm4B-QKjSdRaS60
-active_version: 39c3518b4824ac2a
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: 39c3518b4824ac2a
+  39c3518b4824ac2a:
     settings:
       prop_field_definitions:
         hero_flex_gap:

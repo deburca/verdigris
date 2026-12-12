@@ -1,16 +1,15 @@
 uuid: dd8d8284-a27a-4773-abc8-487cb87e15ea
 langcode: en
-status: true
-dependencies:
-  module:
-    - options
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: m1S1Skd1QU8bm2K9tTRTpCsl6K4frixx3JatKDGSOrM
-active_version: 5b8517841c0015ea
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: 5b8517841c0015ea
+  5b8517841c0015ea:
     settings:
       prop_field_definitions:
         flex_direction:

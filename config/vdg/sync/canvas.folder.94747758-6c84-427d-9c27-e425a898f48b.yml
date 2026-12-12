@@ -5,7 +5,6 @@ dependencies:
   config:
     - canvas.component.sdc.byte_theme.cta
     - canvas.component.sdc.byte_theme.hero-billboard
-    - canvas.component.sdc.byte_theme.hero-blog
     - canvas.component.sdc.byte_theme.hero-side-by-side
     - canvas.component.sdc.hestehoj.cta
     - canvas.component.sdc.hestehoj.hero-billboard
@@ -21,7 +20,6 @@ weight: 0
 items:
   - sdc.byte_theme.cta
   - sdc.byte_theme.hero-billboard
-  - sdc.byte_theme.hero-blog
   - sdc.byte_theme.hero-side-by-side
   - sdc.hestehoj.cta
   - sdc.hestehoj.hero-billboard

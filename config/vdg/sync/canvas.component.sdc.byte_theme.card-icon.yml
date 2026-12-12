@@ -1,20 +1,15 @@
 uuid: e106f506-dc42-4aaf-821e-bdd24cc72f04
 langcode: en
-status: true
-dependencies:
-  config:
-    - filter.format.canvas_html_block
-  module:
-    - link
-    - options
-    - text
-  theme:
-    - byte_theme
+status: false
+dependencies: {  }
 _core:
   default_config_hash: iDwCog-QOe9rl854ZUogKQoTVFDymmYRNbSGdm139O8
-active_version: 6994f5787d7d718d
+active_version: fallback
 versioned_properties:
   active:
+    settings:
+      last_active_version: 6994f5787d7d718d
+  6994f5787d7d718d:
     settings:
       prop_field_definitions:
         tile_size:
