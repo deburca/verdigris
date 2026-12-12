@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3fd4782130db4de855d4cb58dafc0754",
+    "content-hash": "6e8ef505d0c64668a4a32646ddfb7ffa",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1951,20 +1951,21 @@
         },
         {
             "name": "deburca/hestehoj",
-            "version": "v1.2.7",
+            "version": "v1.2.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/hestehoj.git",
-                "reference": "cb5ec52dda475140f086e1fbf2e0800d5322940f"
+                "reference": "8819286107fb5b9a25704d29e1b9c1ea0ddf628e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/hestehoj/zipball/cb5ec52dda475140f086e1fbf2e0800d5322940f",
-                "reference": "cb5ec52dda475140f086e1fbf2e0800d5322940f",
+                "url": "https://api.github.com/repos/deburca/hestehoj/zipball/8819286107fb5b9a25704d29e1b9c1ea0ddf628e",
+                "reference": "8819286107fb5b9a25704d29e1b9c1ea0ddf628e",
                 "shasum": ""
             },
             "require": {
-                "drupal/canvas": "^1"
+                "drupal/canvas": "^1",
+                "drupal/core": "^11.4 || ^12"
             },
             "conflict": {
                 "drupal/experience_builder": "*"
@@ -1977,10 +1978,10 @@
             "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
             "support": {
                 "issues": "https://github.com/deburca/hestehoj/issues",
-                "source": "https://github.com/deburca/hestehoj/tree/v1.2.7"
+                "source": "https://github.com/deburca/hestehoj/tree/v1.2.9"
             },
-            "time": "2026-12-11T09:47:30+00:00",
-            "published-time": "2026-12-11T18:53:31+00:00"
+            "time": "2026-12-12T21:21:57+00:00",
+            "published-time": "2026-12-12T21:22:08+00:00"
         },
         {
             "name": "deburca/quick_silver",
