@@ -17,7 +17,7 @@ dependencies:
     - mercury
 _core:
   default_config_hash: olaJk6kltv7H2Tw5n_kkFG086fk2RjZZHeXNg96Ew5Y
-active_version: ea52afaa15a7b1724bbe87459d3427315afc62e5
+active_version: af16cffe0dc9f59c
 versioned_properties:
   active:
     settings:

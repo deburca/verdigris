@@ -24,7 +24,7 @@ versioned_properties:
         provider: system
     fallback_metadata:
       slot_definitions: null
-  ea52afaa15a7b1724bbe87459d3427315afc62e5:
+  0d7e961dd03aa710:
     settings:
       default_settings:
         id: system_breadcrumb_block
