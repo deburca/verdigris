@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dc75f31ba46ef14979c0862647bfba1a",
+    "content-hash": "3fd4782130db4de855d4cb58dafc0754",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1879,21 +1879,21 @@
         },
         {
             "name": "deburca/beeswax",
-            "version": "1.10.0",
+            "version": "1.10.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/beeswax.git",
-                "reference": "0e6792435bf35376f5ea3f62ce337fae127524bf"
+                "reference": "41069a9dab3f3cfde71687203050e9afdf884489"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/beeswax/zipball/0e6792435bf35376f5ea3f62ce337fae127524bf",
-                "reference": "0e6792435bf35376f5ea3f62ce337fae127524bf",
+                "url": "https://api.github.com/repos/deburca/beeswax/zipball/41069a9dab3f3cfde71687203050e9afdf884489",
+                "reference": "41069a9dab3f3cfde71687203050e9afdf884489",
                 "shasum": ""
             },
             "require": {
                 "drupal/canvas": "^1",
-                "drupal/cva": "^1"
+                "drupal/core": "^11.4 || ^12"
             },
             "conflict": {
                 "drupal/experience_builder": "*"
@@ -1906,10 +1906,10 @@
             "description": "A Drupal theme with a bee and honey identity: a skin for HiveLog pages and account pages, a component-based design system (Tailwind CSS, SDC) and a faint honeycomb background.",
             "support": {
                 "issues": "https://github.com/deburca/beeswax/issues",
-                "source": "https://github.com/deburca/beeswax/tree/1.10.0"
+                "source": "https://github.com/deburca/beeswax/tree/1.10.1"
             },
-            "time": "2026-12-12T20:51:52+00:00",
-            "published-time": "2026-12-12T20:52:00+00:00"
+            "time": "2026-12-12T21:16:12+00:00",
+            "published-time": "2026-12-12T21:16:22+00:00"
         },
         {
             "name": "deburca/drupal-mail-filter",
@@ -1984,20 +1984,20 @@
         },
         {
             "name": "deburca/quick_silver",
-            "version": "v2.1.2",
+            "version": "v2.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/quick_silver.git",
-                "reference": "53a096a3dfaa41ee7ff7b52ccfbd2d6969d84b56"
+                "reference": "5dbf402da6591be1e95522d06e49f4816ea436e8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/quick_silver/zipball/53a096a3dfaa41ee7ff7b52ccfbd2d6969d84b56",
-                "reference": "53a096a3dfaa41ee7ff7b52ccfbd2d6969d84b56",
+                "url": "https://api.github.com/repos/deburca/quick_silver/zipball/5dbf402da6591be1e95522d06e49f4816ea436e8",
+                "reference": "5dbf402da6591be1e95522d06e49f4816ea436e8",
                 "shasum": ""
             },
             "require": {
-                "drupal/cva": "^1"
+                "drupal/core": "^11.4 || ^12"
             },
             "conflict": {
                 "drupal/experience_builder": "*"
@@ -2013,28 +2013,28 @@
             "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
             "support": {
                 "issues": "https://github.com/deburca/quick_silver/issues",
-                "source": "https://github.com/deburca/quick_silver/tree/v2.1.2"
+                "source": "https://github.com/deburca/quick_silver/tree/v2.2.0"
             },
-            "time": "2026-12-12T19:06:09+00:00",
-            "published-time": "2026-12-12T19:06:18+00:00"
+            "time": "2026-12-12T21:13:01+00:00",
+            "published-time": "2026-12-12T21:14:45+00:00"
         },
         {
             "name": "deburca/zwarte_piet",
-            "version": "v1.2.5",
+            "version": "v1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/zwarte_piet.git",
-                "reference": "c4889eb51173f075b349e25a8d0ad8ab711015a2"
+                "reference": "0a36eae4256e8aadc9b6034d98d8188e4d0d1590"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/zwarte_piet/zipball/c4889eb51173f075b349e25a8d0ad8ab711015a2",
-                "reference": "c4889eb51173f075b349e25a8d0ad8ab711015a2",
+                "url": "https://api.github.com/repos/deburca/zwarte_piet/zipball/0a36eae4256e8aadc9b6034d98d8188e4d0d1590",
+                "reference": "0a36eae4256e8aadc9b6034d98d8188e4d0d1590",
                 "shasum": ""
             },
             "require": {
                 "drupal/canvas": "^1",
-                "drupal/cva": "^1"
+                "drupal/core": "^11.4 || ^12"
             },
             "conflict": {
                 "drupal/experience_builder": "*"
@@ -2046,10 +2046,10 @@
             ],
             "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
             "support": {
-                "source": "https://github.com/deburca/zwarte_piet/tree/v1.2.5"
+                "source": "https://github.com/deburca/zwarte_piet/tree/v1.3.0"
             },
-            "time": "2026-12-12T19:54:52+00:00",
-            "published-time": "2026-12-12T19:55:26+00:00"
+            "time": "2026-12-12T21:13:01+00:00",
+            "published-time": "2026-12-12T21:14:55+00:00"
         },
         {
             "name": "defuse/php-encryption",
@@ -4051,85 +4051,6 @@
             }
         },
         {
-            "name": "drupal/byte_theme",
-            "version": "1.0.4",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/byte_theme.git",
-                "reference": "1.0.4"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/byte_theme-1.0.4.zip",
-                "reference": "1.0.4",
-                "shasum": "e0ab00c62aba88b0b74e3830be7bb7ce03fcc033"
-            },
-            "require": {
-                "drupal/canvas": "*",
-                "drupal/core": "^11.3",
-                "drupal/cva": "^1"
-            },
-            "conflict": {
-                "drupal/experience_builder": "*"
-            },
-            "require-dev": {
-                "drupal/canvas": "^1"
-            },
-            "type": "drupal-theme",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.4",
-                    "datestamp": "1792200032",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "balintbrews",
-                    "homepage": "https://www.drupal.org/user/613760"
-                },
-                {
-                    "name": "jurgenhaas",
-                    "homepage": "https://www.drupal.org/user/168924"
-                },
-                {
-                    "name": "pameeela",
-                    "homepage": "https://www.drupal.org/user/1431110"
-                },
-                {
-                    "name": "penyaskito",
-                    "homepage": "https://www.drupal.org/user/959536"
-                },
-                {
-                    "name": "phenaproxima",
-                    "homepage": "https://www.drupal.org/user/205645"
-                },
-                {
-                    "name": "thejimbirch",
-                    "homepage": "https://www.drupal.org/user/2507260"
-                },
-                {
-                    "name": "tim.plunkett",
-                    "homepage": "https://www.drupal.org/user/241634"
-                }
-            ],
-            "description": "Front-end theme for the Byte site template.",
-            "homepage": "https://www.drupal.org/project/byte_theme",
-            "keywords": [
-                "Minimally maintained"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/byte_theme"
-            }
-        },
-        {
             "name": "drupal/canvas",
             "version": "1.14.1",
             "source": {
@@ -5871,59 +5792,6 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/ctools",
                 "issues": "https://www.drupal.org/project/issues/ctools"
-            }
-        },
-        {
-            "name": "drupal/cva",
-            "version": "1.0.2",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/cva.git",
-                "reference": "1.0.2"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/cva-1.0.2.zip",
-                "reference": "1.0.2",
-                "shasum": "22686b107ed6e0f775f36de7f66509489a700fd7"
-            },
-            "require": {
-                "drupal/core": ">=11",
-                "twig/html-extra": "^3.12"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.2",
-                    "datestamp": "1793730319",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "lauriii",
-                    "homepage": "https://www.drupal.org/user/1078742"
-                },
-                {
-                    "name": "pameeela",
-                    "homepage": "https://www.drupal.org/user/1431110"
-                },
-                {
-                    "name": "phenaproxima",
-                    "homepage": "https://www.drupal.org/user/205645"
-                }
-            ],
-            "description": "Provides html_cva Twig function for managing component variants using Class Variance Authority pattern.",
-            "homepage": "https://www.drupal.org/project/cva",
-            "support": {
-                "source": "https://git.drupalcode.org/project/cva"
             }
         },
         {
