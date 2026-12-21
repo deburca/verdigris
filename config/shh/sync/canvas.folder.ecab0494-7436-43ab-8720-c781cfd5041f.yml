@@ -11,7 +11,6 @@ dependencies:
     - canvas.component.sdc.hestehoj.icon
     - canvas.component.sdc.hestehoj.image
     - canvas.component.sdc.hestehoj.text
-    - canvas.component.sdc.mercury.button
 name: Base
 configEntityTypeId: component
 weight: 0
@@ -24,4 +23,3 @@ items:
   - sdc.hestehoj.icon
   - sdc.hestehoj.image
   - sdc.hestehoj.text
-  - sdc.mercury.button

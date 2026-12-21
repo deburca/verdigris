@@ -3,15 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - canvas.component.sdc.mercury.cta
-    - canvas.component.sdc.mercury.hero-billboard
     - canvas.component.sdc.zwarte_piet.hero-billboard
     - canvas.component.sdc.zwarte_piet.hero-side-by-side
 name: Hero
 configEntityTypeId: component
 weight: 0
 items:
-  - sdc.mercury.cta
-  - sdc.mercury.hero-billboard
   - sdc.zwarte_piet.hero-billboard
   - sdc.zwarte_piet.hero-side-by-side

@@ -3,8 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - canvas.component.sdc.mercury.button
-    - canvas.component.sdc.mercury.text
     - canvas.component.sdc.zwarte_piet.anchor
     - canvas.component.sdc.zwarte_piet.badge
     - canvas.component.sdc.zwarte_piet.blockquote
@@ -17,8 +15,6 @@ name: Base
 configEntityTypeId: component
 weight: 0
 items:
-  - sdc.mercury.button
-  - sdc.mercury.text
   - sdc.zwarte_piet.anchor
   - sdc.zwarte_piet.badge
   - sdc.zwarte_piet.blockquote

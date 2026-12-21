@@ -1879,16 +1879,16 @@
         },
         {
             "name": "deburca/beeswax",
-            "version": "1.10.1",
+            "version": "1.10.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/beeswax.git",
-                "reference": "41069a9dab3f3cfde71687203050e9afdf884489"
+                "reference": "f0a9d6599e8be3c8212e5ee972a04827246d7a0c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/beeswax/zipball/41069a9dab3f3cfde71687203050e9afdf884489",
-                "reference": "41069a9dab3f3cfde71687203050e9afdf884489",
+                "url": "https://api.github.com/repos/deburca/beeswax/zipball/f0a9d6599e8be3c8212e5ee972a04827246d7a0c",
+                "reference": "f0a9d6599e8be3c8212e5ee972a04827246d7a0c",
                 "shasum": ""
             },
             "require": {
@@ -1906,10 +1906,10 @@
             "description": "A Drupal theme with a bee and honey identity: a skin for HiveLog pages and account pages, a component-based design system (Tailwind CSS, SDC) and a faint honeycomb background.",
             "support": {
                 "issues": "https://github.com/deburca/beeswax/issues",
-                "source": "https://github.com/deburca/beeswax/tree/1.10.1"
+                "source": "https://github.com/deburca/beeswax/tree/1.10.2"
             },
-            "time": "2026-12-12T21:16:12+00:00",
-            "published-time": "2026-12-12T21:16:22+00:00"
+            "time": "2026-12-21T19:42:21+00:00",
+            "published-time": "2026-12-21T19:42:55+00:00"
         },
         {
             "name": "deburca/drupal-mail-filter",
@@ -1951,16 +1951,16 @@
         },
         {
             "name": "deburca/hestehoj",
-            "version": "v1.2.9",
+            "version": "v1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/hestehoj.git",
-                "reference": "8819286107fb5b9a25704d29e1b9c1ea0ddf628e"
+                "reference": "34c20a5548eec372c7cf52b617655ecabbdd93da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/hestehoj/zipball/8819286107fb5b9a25704d29e1b9c1ea0ddf628e",
-                "reference": "8819286107fb5b9a25704d29e1b9c1ea0ddf628e",
+                "url": "https://api.github.com/repos/deburca/hestehoj/zipball/34c20a5548eec372c7cf52b617655ecabbdd93da",
+                "reference": "34c20a5548eec372c7cf52b617655ecabbdd93da",
                 "shasum": ""
             },
             "require": {
@@ -1978,23 +1978,23 @@
             "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
             "support": {
                 "issues": "https://github.com/deburca/hestehoj/issues",
-                "source": "https://github.com/deburca/hestehoj/tree/v1.2.9"
+                "source": "https://github.com/deburca/hestehoj/tree/v1.3.0"
             },
-            "time": "2026-12-12T21:21:57+00:00",
-            "published-time": "2026-12-12T21:22:08+00:00"
+            "time": "2026-12-21T19:24:15+00:00",
+            "published-time": "2026-12-21T19:24:50+00:00"
         },
         {
             "name": "deburca/quick_silver",
-            "version": "v2.2.0",
+            "version": "v2.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/quick_silver.git",
-                "reference": "5dbf402da6591be1e95522d06e49f4816ea436e8"
+                "reference": "647c7d525cb6e7ba879316bd5998bfa98e5c9c7c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/quick_silver/zipball/5dbf402da6591be1e95522d06e49f4816ea436e8",
-                "reference": "5dbf402da6591be1e95522d06e49f4816ea436e8",
+                "url": "https://api.github.com/repos/deburca/quick_silver/zipball/647c7d525cb6e7ba879316bd5998bfa98e5c9c7c",
+                "reference": "647c7d525cb6e7ba879316bd5998bfa98e5c9c7c",
                 "shasum": ""
             },
             "require": {
@@ -2014,23 +2014,23 @@
             "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
             "support": {
                 "issues": "https://github.com/deburca/quick_silver/issues",
-                "source": "https://github.com/deburca/quick_silver/tree/v2.2.0"
+                "source": "https://github.com/deburca/quick_silver/tree/v2.3.0"
             },
-            "time": "2026-12-12T21:13:01+00:00",
-            "published-time": "2026-12-12T21:14:45+00:00"
+            "time": "2026-12-21T18:56:49+00:00",
+            "published-time": "2026-12-21T18:57:29+00:00"
         },
         {
             "name": "deburca/zwarte_piet",
-            "version": "v1.3.0",
+            "version": "v1.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/zwarte_piet.git",
-                "reference": "0a36eae4256e8aadc9b6034d98d8188e4d0d1590"
+                "reference": "2d598a7f3ab33677ba8639c06408467cabc8e067"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/zwarte_piet/zipball/0a36eae4256e8aadc9b6034d98d8188e4d0d1590",
-                "reference": "0a36eae4256e8aadc9b6034d98d8188e4d0d1590",
+                "url": "https://api.github.com/repos/deburca/zwarte_piet/zipball/2d598a7f3ab33677ba8639c06408467cabc8e067",
+                "reference": "2d598a7f3ab33677ba8639c06408467cabc8e067",
                 "shasum": ""
             },
             "require": {
@@ -2047,10 +2047,10 @@
             ],
             "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
             "support": {
-                "source": "https://github.com/deburca/zwarte_piet/tree/v1.3.0"
+                "source": "https://github.com/deburca/zwarte_piet/tree/v1.4.0"
             },
-            "time": "2026-12-12T21:13:01+00:00",
-            "published-time": "2026-12-12T21:14:55+00:00"
+            "time": "2026-12-21T19:30:25+00:00",
+            "published-time": "2026-12-21T19:30:58+00:00"
         },
         {
             "name": "defuse/php-encryption",

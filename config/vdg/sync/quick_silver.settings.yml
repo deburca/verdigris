@@ -9,4 +9,4 @@ features:
   node_user_picture: true
 logo:
   use_default: true
-scheme: light
+scheme: auto

@@ -10,8 +10,6 @@ dependencies:
     - canvas.component.sdc.hestehoj.group
     - canvas.component.sdc.hestehoj.navbar
     - canvas.component.sdc.hestehoj.section
-    - canvas.component.sdc.mercury.footer
-    - canvas.component.sdc.mercury.navbar
 name: Layout
 configEntityTypeId: component
 weight: 0
@@ -23,5 +21,3 @@ items:
   - sdc.hestehoj.group
   - sdc.hestehoj.navbar
   - sdc.hestehoj.section
-  - sdc.mercury.footer
-  - sdc.mercury.navbar

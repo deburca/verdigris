@@ -3,8 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - canvas.component.sdc.mercury.footer
-    - canvas.component.sdc.mercury.navbar
     - canvas.component.sdc.zwarte_piet.accordion
     - canvas.component.sdc.zwarte_piet.accordion-container
     - canvas.component.sdc.zwarte_piet.footer
@@ -16,8 +14,6 @@ name: Layout
 configEntityTypeId: component
 weight: 0
 items:
-  - sdc.mercury.footer
-  - sdc.mercury.navbar
   - sdc.zwarte_piet.accordion
   - sdc.zwarte_piet.accordion-container
   - sdc.zwarte_piet.footer
