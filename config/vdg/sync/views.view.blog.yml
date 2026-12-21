@@ -484,7 +484,7 @@ display:
         options:
           grouping: {  }
           row_class: ''
-          default_row_class: false
+          default_row_class: true
           columns:
             field_featured_image: field_featured_image
             title: title
@@ -493,14 +493,14 @@ display:
             field_featured_image:
               sortable: false
               default_sort_order: asc
-              align: views-align-left
+              align: ''
               separator: ''
               empty_column: false
               responsive: ''
             title:
               sortable: false
               default_sort_order: asc
-              align: views-align-left
+              align: ''
               separator: ''
               empty_column: false
               responsive: ''
@@ -512,13 +512,10 @@ display:
           description: ''
           class: ''
       row:
-        type: fields
+        type: 'entity:node'
         options:
-          default_field_elements: true
-          inline:
-            title: title
-          separator: ''
-          hide_empty: false
+          relationship: none
+          view_mode: card
       defaults:
         use_ajax: false
         pager: false
