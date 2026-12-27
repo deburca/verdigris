@@ -362,7 +362,7 @@ display:
         options:
           submit_button: Udfør
           reset_button: false
-          reset_button_label: Nulstil
+          reset_button_label: Gendan
           exposed_sorts_label: 'Sortér efter'
           expose_sort_order: true
           sort_asc_label: Stigende

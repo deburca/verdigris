@@ -6,6 +6,7 @@ dependencies:
     - field.storage.bat_event.event_dates
   module:
     - bat_event
+    - bat_event_series
     - datetime
     - datetime_range
 _core:
@@ -36,7 +37,7 @@ display:
           entity_type: bat_event
           entity_field: id
           plugin_id: field
-          label: Id
+          label: ID
           exclude: false
           alter:
             alter_text: false
@@ -267,6 +268,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: true
           group_info:
             label: 'Event Dates'

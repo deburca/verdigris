@@ -85,7 +85,7 @@ display:
           entity_type: bat_unit
           entity_field: id
           plugin_id: field
-          label: Id
+          label: ID
           exclude: false
           alter:
             alter_text: false

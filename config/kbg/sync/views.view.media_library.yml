@@ -159,7 +159,7 @@ display:
         options:
           submit_button: 'Tilføj filtre'
           reset_button: false
-          reset_button_label: Nulstil
+          reset_button_label: Gendan
           exposed_sorts_label: 'Sortér efter'
           expose_sort_order: false
           sort_asc_label: Stigende

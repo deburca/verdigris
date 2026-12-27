@@ -44,6 +44,7 @@ content:
     weight: 0
     region: content
 hidden:
+  created: true
   langcode: true
   search_api_excerpt: true
   tmgmt_translation_skills: true

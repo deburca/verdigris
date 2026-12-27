@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - bat_booking.booking_bundle.bee
     - commerce_order.commerce_order_item_type.bee
     - field.storage.commerce_order_item.field_booking
 id: commerce_order_item.bee.field_booking

@@ -2,7 +2,10 @@ uuid: 61eb33a5-0733-403a-90b1-a0e39d67e08e
 langcode: da
 status: true
 dependencies:
+  config:
+    - workflows.workflow.basic_editorial
   module:
+    - content_moderation
     - node
     - user
   enforced:
@@ -436,9 +439,9 @@ display:
       exposed_form:
         type: basic
         options:
-          submit_button: Filtrér
+          submit_button: Filter
           reset_button: true
-          reset_button_label: Nulstil
+          reset_button_label: Gendan
           exposed_sorts_label: 'Sortér efter'
           expose_sort_order: true
           sort_asc_label: Stigende

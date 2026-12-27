@@ -525,9 +525,9 @@ display:
       exposed_form:
         type: basic
         options:
-          submit_button: Filtrér
+          submit_button: Filter
           reset_button: true
-          reset_button_label: Nulstil
+          reset_button_label: Gendan
           exposed_sorts_label: 'Sortér efter'
           expose_sort_order: true
           sort_asc_label: Stigende
@@ -793,6 +793,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -839,6 +841,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''

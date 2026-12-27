@@ -145,6 +145,7 @@ module:
   tagify_user_list: 0
   taxonomy: 0
   text: 0
+  text_with_summary: 0
   token: 0
   trash: 0
   update: 0
@@ -156,8 +157,7 @@ module:
   content_translation: 10
   views: 10
 theme:
-  claro: 0
-  gin: 0
   canvas_stark: 0
   easy_email_theme: 0
   hestehoj: 0
+  default_admin: 0

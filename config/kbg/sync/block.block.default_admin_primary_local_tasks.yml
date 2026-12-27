@@ -1,0 +1,22 @@
+uuid: 199a946f-45d2-465f-88e2-b1d4ad2efdb0
+langcode: da
+status: true
+dependencies:
+  theme:
+    - default_admin
+_core:
+  default_config_hash: KxeVrufbNdEHyWTX59ecZS4IKqRyAZHDmElZrPbUMmo
+id: default_admin_primary_local_tasks
+theme: default_admin
+region: header
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primære faneblade'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

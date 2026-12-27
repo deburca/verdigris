@@ -2,7 +2,10 @@ uuid: b3974074-3bed-4516-b1bf-c9a00aee7941
 langcode: en
 status: true
 dependencies:
+  config:
+    - workflows.workflow.basic_editorial
   module:
+    - content_moderation
     - node
     - user
   enforced:

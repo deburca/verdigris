@@ -114,8 +114,7 @@ module:
   content_translation: 10
   views: 10
 theme:
-  claro: 0
-  gin: 0
   canvas_stark: 0
   easy_email_theme: 0
   zwarte_piet: 0
+  default_admin: 0
