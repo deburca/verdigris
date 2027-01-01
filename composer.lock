@@ -1949,16 +1949,16 @@
         },
         {
             "name": "deburca/quick_silver",
-            "version": "v2.3.0",
+            "version": "v2.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/quick_silver.git",
-                "reference": "647c7d525cb6e7ba879316bd5998bfa98e5c9c7c"
+                "reference": "efbd8c296a5d1fcab7598f337b13e4384a8c65f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/quick_silver/zipball/647c7d525cb6e7ba879316bd5998bfa98e5c9c7c",
-                "reference": "647c7d525cb6e7ba879316bd5998bfa98e5c9c7c",
+                "url": "https://api.github.com/repos/deburca/quick_silver/zipball/efbd8c296a5d1fcab7598f337b13e4384a8c65f5",
+                "reference": "efbd8c296a5d1fcab7598f337b13e4384a8c65f5",
                 "shasum": ""
             },
             "require": {
@@ -1978,10 +1978,10 @@
             "description": "A scalable, modern Drupal CMS prototype theme, integrating cutting-edge front-end tools and a flexible, component-based design system.",
             "support": {
                 "issues": "https://github.com/deburca/quick_silver/issues",
-                "source": "https://github.com/deburca/quick_silver/tree/v2.3.0"
+                "source": "https://github.com/deburca/quick_silver/tree/v2.3.1"
             },
-            "time": "2026-12-21T18:56:49+00:00",
-            "published-time": "2026-12-21T18:57:29+00:00"
+            "time": "2027-01-01T16:30:31+00:00",
+            "published-time": "2027-01-01T16:30:42+00:00"
         },
         {
             "name": "deburca/zwarte_piet",
