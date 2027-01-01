@@ -3,11 +3,14 @@ _core:
 content_root: ''
 assertiveness: assertive
 no_load: ''
+exclude_paths: {  }
 ignore_all_if_absent: ''
 ignore_elements: ''
 panel_no_cover: ''
 embedded_content_warning: ''
 download_links: ''
+bad_link_sources: ''
+subheading_max_words: 300
 link_strings_new_windows: ''
 ignore_link_strings: ''
 link_ignore_selector: 'svg.ext, svg.mailto, .link-purpose-text'
@@ -29,5 +32,5 @@ live_h3: ''
 live_h4: ''
 hide_edit_links: ''
 ck5_table_headers: row
-tests_off: 'CONTRAST_WARNING_GRAPHIC,LINK_CLICK_HERE,LINK_IMAGE_ALT'
+tests_off: 'CONTRAST_WARNING_GRAPHIC,LINK_CLICK_HERE,LINK_IMAGE_ALT,HREF_UNALIASED,QA_NO_SUBHEADINGS'
 ignore_tests: {  }
