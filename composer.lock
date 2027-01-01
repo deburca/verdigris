@@ -11552,16 +11552,16 @@
         },
         {
             "name": "hivelog/hivelog",
-            "version": "4.5.1",
+            "version": "4.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/deburca/hivelog.git",
-                "reference": "5bad6ffa056a9c6ba649175be1c3eb93bde4b88a"
+                "reference": "05e091453757e659a72c257a1afca77b8c4e54ab"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/deburca/hivelog/zipball/5bad6ffa056a9c6ba649175be1c3eb93bde4b88a",
-                "reference": "5bad6ffa056a9c6ba649175be1c3eb93bde4b88a",
+                "url": "https://api.github.com/repos/deburca/hivelog/zipball/05e091453757e659a72c257a1afca77b8c4e54ab",
+                "reference": "05e091453757e659a72c257a1afca77b8c4e54ab",
                 "shasum": ""
             },
             "require": {
@@ -11608,10 +11608,10 @@
             "homepage": "https://github.com/deburca/hivelog",
             "support": {
                 "issues": "https://github.com/deburca/hivelog/issues",
-                "source": "https://github.com/deburca/hivelog/tree/4.5.1"
+                "source": "https://github.com/deburca/hivelog/tree/4.5.2"
             },
-            "time": "2026-11-25T18:44:11+00:00",
-            "published-time": "2026-11-25T18:58:07+00:00"
+            "time": "2027-01-01T15:44:42+00:00",
+            "published-time": "2027-01-01T16:02:18+00:00"
         },
         {
             "name": "html2text/html2text",
