@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "40035b3b246c924c797a451361347d41",
+    "content-hash": "3e0c72aceee64776e5e9030baa115143",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -5338,16 +5338,16 @@
         },
         {
             "name": "drupal/core",
-            "version": "11.x-dev",
+            "version": "11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core.git",
-                "reference": "e91f09fd4ee2ee635afc144ff60db41ef66c2ca6"
+                "reference": "a4734b8206cc16c1ca8ff368f5e2608f0370c293"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core/zipball/e91f09fd4ee2ee635afc144ff60db41ef66c2ca6",
-                "reference": "e91f09fd4ee2ee635afc144ff60db41ef66c2ca6",
+                "url": "https://api.github.com/repos/drupal/core/zipball/a4734b8206cc16c1ca8ff368f5e2608f0370c293",
+                "reference": "a4734b8206cc16c1ca8ff368f5e2608f0370c293",
                 "shasum": ""
             },
             "require": {
@@ -5374,7 +5374,7 @@
                 "guzzlehttp/guzzle": "^7.15.2 || ^8.0.1",
                 "guzzlehttp/psr7": "^2.13 || ^3.0",
                 "justinrainbow/json-schema": "^5.2 || ^6.5.2",
-                "masterminds/html5": "^2.14.0",
+                "masterminds/html5": "^2.12.0",
                 "mck89/peast": "^1.17.4",
                 "pear/archive_tar": "^1.4.14",
                 "php": ">=8.3.0",
@@ -5444,7 +5444,6 @@
             "suggest": {
                 "ext-zip": "Needed to extend the plugin.manager.archiver service capability with the handling of files in the ZIP format."
             },
-            "default-branch": true,
             "bin": [
                 "scripts/dr"
             ],
@@ -5521,7 +5520,7 @@
             ],
             "description": "Drupal is an open source content management platform powering millions of websites and applications.",
             "support": {
-                "source": "https://github.com/drupal/core/tree/11.x"
+                "source": "https://github.com/drupal/core/tree/11.5.1"
             },
             "funding": [
                 {
@@ -5529,12 +5528,12 @@
                     "type": "other"
                 }
             ],
-            "time": "2027-01-01T11:04:42+00:00",
-            "published-time": "2027-01-01T11:24:28+00:00"
+            "time": "2026-12-16T17:12:38+00:00",
+            "published-time": "2026-12-16T18:02:01+00:00"
         },
         {
             "name": "drupal/core-composer-scaffold",
-            "version": "11.x-dev",
+            "version": "11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-composer-scaffold.git",
@@ -5556,7 +5555,6 @@
             "require-dev": {
                 "composer/composer": "^1.8@stable"
             },
-            "default-branch": true,
             "type": "composer-plugin",
             "extra": {
                 "class": "Drupal\\Composer\\Plugin\\Scaffold\\Plugin",
@@ -5579,10 +5577,10 @@
                 "drupal"
             ],
             "support": {
-                "source": "https://github.com/drupal/core-composer-scaffold/tree/11.x"
+                "source": "https://github.com/drupal/core-composer-scaffold/tree/11.5.1"
             },
             "time": "2026-07-09T23:23:20+00:00",
-            "published-time": "2026-07-09T23:50:00+00:00"
+            "published-time": "2026-12-16T18:03:13+00:00"
         },
         {
             "name": "drupal/core-project-message",
@@ -5679,27 +5677,27 @@
         },
         {
             "name": "drupal/core-recommended",
-            "version": "11.x-dev",
+            "version": "11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-recommended.git",
-                "reference": "d3efb2b7f4457d91bdf43d0d4c433af28c6e3eb7"
+                "reference": "263e3f0203135cdd547a8e44263665ac6fdc5f59"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core-recommended/zipball/d3efb2b7f4457d91bdf43d0d4c433af28c6e3eb7",
-                "reference": "d3efb2b7f4457d91bdf43d0d4c433af28c6e3eb7",
+                "url": "https://api.github.com/repos/drupal/core-recommended/zipball/263e3f0203135cdd547a8e44263665ac6fdc5f59",
+                "reference": "263e3f0203135cdd547a8e44263665ac6fdc5f59",
                 "shasum": ""
             },
             "require": {
                 "asm89/stack-cors": "~v2.4.0",
                 "composer/semver": "~3.6.0",
                 "doctrine/lexer": "~3.0.3",
-                "drupal/core": "11.x-dev",
+                "drupal/core": "11.5.1",
                 "egulias/email-validator": "~4.0.4",
                 "justinrainbow/json-schema": "~6.14.0",
                 "marc-mabe/php-enum": "~v4.7.2",
-                "masterminds/html5": "~2.14.0",
+                "masterminds/html5": "~2.12.0",
                 "mck89/peast": "~v1.18.1",
                 "pear/archive_tar": "~1.6.1",
                 "pear/console_getopt": "~v1.4.3",
@@ -5753,10 +5751,10 @@
             ],
             "description": "Core and its dependencies with known-compatible minor versions. Require this project INSTEAD OF drupal/core.",
             "support": {
-                "source": "https://github.com/drupal/core-recommended/tree/11.x"
+                "source": "https://github.com/drupal/core-recommended/tree/11.5.1"
             },
-            "time": "2026-12-30T20:30:15+00:00",
-            "published-time": "2026-12-30T21:13:14+00:00"
+            "time": "2026-12-16T17:12:38+00:00",
+            "published-time": "2026-12-16T18:02:53+00:00"
         },
         {
             "name": "drupal/core-vendor-hardening",
@@ -24617,7 +24615,14 @@
             "published-time": "2026-12-09T11:00:28+00:00"
         }
     ],
-    "aliases": [],
+    "aliases": [
+        {
+            "package": "masterminds/html5",
+            "version": "2.14.0.0",
+            "alias": "2.12.0",
+            "alias_normalized": "2.12.0.0"
+        }
+    ],
     "minimum-stability": "dev",
     "stability-flags": {
         "drupal/bat": 5,
