@@ -47,7 +47,6 @@ module:
   friendlycaptcha: 0
   geofield: 0
   gin_login: 0
-  gin_toolbar: 0
   honeypot: 0
   image: 0
   jquery_ui: 0
