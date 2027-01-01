@@ -67,7 +67,6 @@ module:
   focal_point: 0
   friendlycaptcha: 0
   gin_login: 0
-  gin_toolbar: 0
   honeypot: 0
   image: 0
   inline_entity_form: 0
